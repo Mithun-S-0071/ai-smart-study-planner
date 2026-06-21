@@ -56,61 +56,48 @@ Artificial Intelligence
 Google Gemini API (Gemini 2.5 Flash)
 Project Structure
 Studix
-│
-├── frontend
-│   ├── html
-│   ├── css
-│   ├── js
-│   └── img
-│
-├── backend
-│   ├── controllers
-│   ├── models
-│   ├── routes
-│   ├── firebase
-│   └── run.py
-│
-├── llm_server.py
-├── requirements.txt
-└── README.md
+
+frontend
+    html
+    css
+    js
+    img
+
+backend
+    controllers
+    models
+    routes
+    firebase
+    run.py
+
+    llm_server.py
+    requirements.txt
+    README.md
 Workflow
 Register/Login
-      │
-      ▼
+
 Dashboard
-      │
-      ▼
+
 View Subjects
-      │
-      ▼
+
 Select Topic
-      │
-      ▼
+
 Add Task
-      │
-      ▼
+    
 Study Topic
-      │
-      ▼
+      
 Generate AI Mock Test
-      │
-      ▼
+      
 Answer 10 Questions
-      │
-      ▼
+      
 Score Evaluation
-      │
-      ▼
+      
 Score ≥ 6 ?
-   ┌──────────────┐
-   │              │
- Yes            No
-   │              │
-   ▼              ▼
-Task          Retry Test
+
+ Yes (Pass)            No (Fail)
+
 Completed
-   │
-   ▼
+
 Results Stored in Firebase
 Future Enhancements
 Personalized AI study recommendations
