@@ -1,0 +1,151 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #020b2d, #08142f);
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(255,255,255,0.05);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+/* Main section */
+.subjects-section {
+    padding: 40px;
+}
+
+.subject-title {
+    text-align: center;
+    font-size: 35px;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+/* Unit cards */
+.unit-card {
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.unit-card h2 {
+    margin-bottom: 20px;
+}
+
+/* Topic rows */
+.topic-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.05);
+    padding: 12px 18px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* FIXED BUTTON */
+.add-task-btn {
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-task-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 15px rgba(0,198,255,0.5);
+}
+
+/* Practical section */
+.practical-section {
+    margin-top: 40px;
+}
+
+.practical-list {
+    list-style: none;
+    padding: 0;
+}
+
+.practical-list li {
+    background: rgba(255,255,255,0.08);
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+/* Topic cards */
+.topic-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.06);
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    transition: 0.3s ease;
+}
+
+.topic-card:hover {
+    background: rgba(0,198,255,0.15);
+    transform: translateX(5px);
+}
+
+/* Practical cards */
+.practical-list li {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.08);
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.practical-list li:hover {
+    background: rgba(0,198,255,0.15);
+}
+
+/* Better spacing */
+.unit-card h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .topic-card,
+    .practical-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .add-task-btn {
+        width: 100%;
+    }
+}

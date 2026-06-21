@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studix - Smart Study Planner</title>
+
+  <link rel="icon" href="../img/academic.png" type="image/png" />
+  <link rel="stylesheet" href="../css/index.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo" title="AI-Based Smart Study Planner for Students">Studix</div>
+
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How It Works</a>
+      <a href="#articles">Articles</a>
+      <a href="#preview">Preview</a>
+      <a href="#contact">Contact</a>
+      <a href="login.html" class="nav-btn">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <span class="hero-badge">AI-Powered Student Productivity</span>
+      <h1>Plan Smarter, <br>Study Better with <span>Studix</span></h1>
+
+      <p>
+        Studix is a modern study planner built for students to organize tasks,
+        manage subjects, track academic progress, and get AI-based study guidance
+        in one simple platform.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="create.html" class="btn primary">Get Started</a>
+        <a href="#features" class="btn outline">Explore Features</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="../img/11.jpg" alt="Study Planner Illustration" />
+    </div>
+  </section>
+
+  <section class="how-it-works" id="how">
+    <div class="section-heading">
+      <h2>How It Works</h2>
+      <p>Studix makes study management simple, clear, and effective for students.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step-card" onclick="showCard('Create a Study Plan','Students can add subjects, tasks, deadlines, and priority levels in one place. This helps build a proper daily and weekly study routine.','img/12.jpg')">
+        <img src="../img/12.jpg" alt="Plan" />
+        <h3>Create a Plan</h3>
+        <p>Add subjects, tasks, and study dates easily.</p>
+      </div>
+
+      <div class="step-card" onclick="showCard('Use AI Guidance','Students can enter a topic and number of days. The system provides a day-wise learning plan.','img/16.jpg')">
+        <img src="../img/16.jpg" alt="AI" />
+        <h3>Use AI Guidance</h3>
+        <p>Generate day-wise topic plans with smart support.</p>
+      </div>
+
+      <div class="step-card" onclick="showCard('Track Progress','Students can monitor completed and pending tasks, helping them stay disciplined and consistent.','img/17.jpg')">
+        <img src="../img/17.jpg" alt="Progress" />
+        <h3>Track Progress</h3>
+        <p>Stay focused by monitoring study completion.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="section-heading">
+      <h2>Why Choose Studix?</h2>
+      <p>Everything students need for smarter academic planning.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card" onclick="showCard('Smart Planner','Organize subject-wise tasks, revision schedules, deadlines, and learning goals.','img/18.jpg')">
+        <img src="../img/18.jpg" alt="Planner" />
+        <h3>Smart Planner</h3>
+        <p>Organize daily and subject-wise study schedules.</p>
+      </div>
+
+      <div class="feature-card" onclick="showCard('AI Study Help','Get simple topic-based learning paths and day-wise study plans.','img/19.jpg')">
+        <img src="../img/19.jpg" alt="AI Help" />
+        <h3>AI Study Help</h3>
+        <p>Get guided topic planning with smart support.</p>
+      </div>
+
+      <div class="feature-card" onclick="showCard('Task Tracking','Add, complete, and delete academic tasks easily.','img/20.jpg')">
+        <img src="../img/20.jpg" alt="Tracking" />
+        <h3>Task Tracking</h3>
+        <p>Manage completed and pending study tasks clearly.</p>
+      </div>
+
+      <div class="feature-card" onclick="showCard('Productivity Boost','Improve focus, discipline, and time management.','img/21.jpg')">
+        <img src="../img/21.jpg" alt="Goal" />
+        <h3>Productivity Boost</h3>
+        <p>Improve focus, discipline, and time management.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="article-section" id="articles">
+    <div class="section-heading">
+      <h2>Latest Study Articles</h2>
+      <p>Explore useful learning resources, AI tools, and study productivity updates.</p>
+    </div>
+
+    <div class="article-grid">
+      <div class="article-card">
+        <img src="../img/12.jpg" alt="Create Plan" />
+        <div class="article-content">
+          <span class="article-meta">March 7, 2026 • 25 min Plan</span>
+          <h3>Create a Plan</h3>
+          <p>Organize subjects, tasks, deadlines, and priority levels in a smart way.</p>
+        </div>
+      </div>
+
+      <div class="article-card">
+        <img src="../img/14.jpg" alt="Learn" />
+        <div class="article-content">
+          <span class="article-meta">February 26, 2026 • 20 min Understanding</span>
+          <h3>Learn Step by Step</h3>
+          <p>Build strong knowledge by understanding topics in a structured order.</p>
+        </div>
+      </div>
+
+      <div class="article-card">
+        <img src="../img/13.jpg" alt="Practice" />
+        <div class="article-content">
+          <span class="article-meta">February 27, 2026 • 15 min Practice</span>
+          <h3>Practice Regularly</h3>
+          <p>Solve problems and review topics to improve exam readiness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="preview-section" id="preview">
+    <div class="preview-text">
+      <h2>Manage Your Complete Study Workflow</h2>
+      <p>
+        Studix gives students a clean dashboard to manage planner tasks,
+        AI-generated topic guidance, and academic productivity in one place.
+      </p>
+      <a href="login.html" class="btn primary">Open Dashboard</a>
+    </div>
+
+    <div class="preview-image" onclick="showCard('Dashboard Overview','The Studix dashboard provides a clear view of all study tasks, AI guidance, and progress tracking.','img/15.jpg')">
+      <img src="../img/15.jpg" alt="Dashboard Preview" />
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container">
+      <h1>What you can do with Studix</h1>
+      <p class="subtitle">From exam prep to homework help—everything you need to learn faster and smarter.</p>
+
+      <div class="wide-card green">
+        <div class="icon-box">📱</div>
+        <div class="feature-content">
+          <h2>Exam Preparation & Review</h2>
+          <p>Create flashcards, quizzes, and revision plans for better exam preparation.</p>
+        </div>
+      </div>
+
+      <div class="wide-card purple">
+        <div class="icon-box">📄</div>
+        <div class="feature-content">
+          <h2>Homework Help & Assignment Support</h2>
+          <p>Generate summaries and study materials to simplify complex assignments.</p>
+        </div>
+      </div>
+
+      <div class="wide-card blue">
+        <div class="icon-box">🔍</div>
+        <div class="feature-content">
+          <h2>Research and Study Content Creation</h2>
+          <p>Turn articles and notes into clear study content for better understanding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Start Your Smart Study Journey Today</h2>
+    <p>Plan better, stay consistent, and study with confidence using Studix.</p>
+    <a href="create.html" class="btn primary">Create Account</a>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="footer-content">
+      <div>
+        <h3>Studix</h3>
+        <p>AI-Based Smart Study Planner for Students</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="planner.html">Planner</a></p>
+        <p><a href="ai.html">AI Planner</a></p>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p><a href="mailto:sabithtodo@gmail.com">sabithtodo@gmail.com</a></p>
+        <p><a href="https://github.com/sabith-todo/AI-Study-Planner" target="_blank">GitHub</a></p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2026 Studix. All Rights Reserved.</p>
+  </footer>
+
+  <div class="overlay" id="overlay" onclick="closeCard()"></div>
+
+  <div id="bigCard">
+    <img id="bigCardImg" src="" alt="Feature Image" />
+    <h2 id="bigCardTitle"></h2>
+    <p id="bigCardText"></p>
+    <button onclick="closeCard()">Close</button>
+  </div>
+
+  <script>
+    function showCard(title, text, img) {
+      document.getElementById("bigCardTitle").innerText = title;
+      document.getElementById("bigCardText").innerText = text;
+      document.getElementById("bigCardImg").src = img;
+      document.getElementById("bigCard").style.display = "block";
+      document.getElementById("overlay").style.display = "block";
+    }
+
+    function closeCard() {
+      document.getElementById("bigCard").style.display = "none";
+      document.getElementById("overlay").style.display = "none";
+    }
+  </script>
+</body>
+</html>

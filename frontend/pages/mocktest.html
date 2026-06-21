@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studix Mock Test</title>
+
+    <link rel="stylesheet" href="../css/mocktest.css">
+    <link rel="icon" href="../img/academic.png">
+</head>
+
+<body class="mocktest-page">
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Studix</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="planner.html">Back to Planner</a>
+        </nav>
+    </header>
+
+
+    <!-- Test Section -->
+    <section class="mocktest-section">
+        <div class="mocktest-box">
+
+            <h1>Mock Test</h1>
+
+            <p class="subtitle">
+                Complete this quiz to validate your understanding before marking the topic as completed.
+            </p>
+
+            <!-- Subject + Topic -->
+            <div class="topic-info">
+                <h2 id="subjectName">Loading Subject...</h2>
+                <p id="topicName">Loading Topic...</p>
+            </div>
+
+
+            <!-- Timer (optional future feature) -->
+            <div class="test-meta">
+                <span>Questions: 10</span>
+                <span>MCQ Based Questions</span>
+            </div>
+
+
+            <!-- Questions Container -->
+            <div id="quizContainer">
+                <div class="loading-box">
+                    Generating questions...
+                </div>
+            </div>
+
+
+            <!-- Submit Button -->
+            <div class="submit-section">
+                <button
+                    class="submit-btn"
+                    onclick="submitTest()"
+                >
+                    Submit Test
+                </button>
+            </div>
+
+
+            <!-- Result -->
+            <div
+                id="resultBox"
+                class="result-box"
+                style="display:none;"
+            >
+                <h2>Test Result</h2>
+                <p id="scoreText"></p>
+
+                <button
+                    class="planner-btn"
+                    onclick="goBackPlanner()"
+                >
+                    Return to Planner
+                </button>
+                <div id="answerReview" class="answer-review"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="../js/mocktest.js"></script>
+
+</body>
+</html>

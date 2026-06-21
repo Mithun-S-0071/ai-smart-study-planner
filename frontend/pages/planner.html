@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studix Planner</title>
+
+    <link rel="icon" href="../img/academic.png">
+    <link rel="stylesheet" href="../css/planner.css">
+</head>
+
+<body class="planner-page">
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Studix</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="ai.html">AI Assistant</a>
+        </nav>
+    </header>
+
+
+    <!-- Planner Section -->
+    <section class="planner-section">
+        <div class="planner-box">
+
+            <h1>Smart Study Planner</h1>
+
+            <p class="planner-subtitle">
+                Add study topics, prepare for them, and validate your learning through mock tests.
+            </p>
+
+
+            <!-- Task Form -->
+            <div class="planner-form">
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input 
+                        type="text"
+                        id="subject"
+                        placeholder="Selected subject"
+                        readonly
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="task">Topic / Practical</label>
+                    <input 
+                        type="text"
+                        id="task"
+                        placeholder="Selected topic"
+                        readonly
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Study Date</label>
+                    <input type="date" id="date">
+                </div>
+
+                <div class="form-group">
+                    <label for="priority">Importance Level</label>
+                    <select id="priority">
+                        <option value="">Select Importance</option>
+                        <option value="High">High</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+                </div>
+
+                <button class="add-btn" onclick="addTask()">
+                    Add Study Plan
+                </button>
+            </div>
+
+
+            <!-- Summary -->
+            <div class="summary-box">
+
+                <div class="summary-card">
+                    <h3 id="totalTasks">0</h3>
+                    <p>Total Plans</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3 id="completedTasks">0</h3>
+                    <p>Tests Passed</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3 id="pendingTasks">0</h3>
+                    <p>Pending Topics</p>
+                </div>
+
+            </div>
+
+
+            <!-- Task List -->
+            <div class="task-list-section">
+                <h2>My Study Plans</h2>
+
+                <p class="planner-note">
+                    Complete your topic only after taking the mock test.
+                </p>
+
+                <ul id="taskList">
+                    <!-- Dynamic tasks -->
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="../js/planner.js"></script>
+
+</body>
+</html>

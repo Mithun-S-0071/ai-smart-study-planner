@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studix Dashboard</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="icon" href="../img/academic.png">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Studix</div>
+
+        <nav>
+            <a href="planner.html">Planner</a>
+            <a href="ai.html">AI Chat</a>
+
+            <!-- FIXED logout -->
+            <button class="logout-btn" onclick="logoutUser()">
+                Logout
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome-section">
+        <div class="welcome-box">
+            <h1>Welcome Back</h1>
+            <p>
+                Track your semester progress,
+                manage tasks and study smarter.
+            </p>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <h2 id="subjectCount">0</h2>
+                    <p>Subjects</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="taskCount">0</h2>
+                    <p>Pending Tasks</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="materialCount">0</h2>
+                    <p>Study Materials</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SUBJECT SECTION -->
+    <section class="subjects-section">
+        <h2>Current Semester Subjects</h2>
+
+        <div class="subject-grid" id="subjectsContainer">
+            <!-- Dynamic subjects -->
+        </div>
+
+        <!-- Empty State -->
+        <div
+            id="noSubjectsMessage"
+            style="display:none; text-align:center; margin-top:20px;"
+        >
+            <h3>
+                You haven't selected any subjects right now 
+            </h3>
+
+            <p>
+                Add semester subjects to begin tracking.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- TODAY TASKS -->
+    <section class="task-section">
+        <h2>Today's Tasks</h2>
+
+        <div class="task-box">
+
+            <!-- FIXED ID -->
+            <div id="todayTasks">
+                <p>No tasks added yet</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROGRESS -->
+    <section class="progress-section">
+        <h2>Your Progress</h2>
+
+        <div class="progress-grid">
+
+            <div class="progress-card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="progress-card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="progress-card">
+                <h3>Subjects Completed</h3>
+                <p id="completedSubjects">0</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- DEADLINES -->
+    <section class="deadline-section">
+        <h2>Upcoming Deadlines</h2>
+
+        <div class="deadline-box">
+
+            <!-- Correct ID already -->
+            <div id="deadlineList">
+                <p>No deadlines scheduled right now</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- AI SHORTCUT -->
+    <section class="ai-shortcut">
+        <h2>Need Help Studying?</h2>
+
+        <p>
+            Ask your AI assistant for topic explanations
+            and study planning.
+        </p>
+
+        <a href="ai.html">
+            <button>Open AI Assistant</button>
+        </a>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Studix | Smart Study Planner</p>
+    </footer>
+
+
+    <!-- SCRIPT -->
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

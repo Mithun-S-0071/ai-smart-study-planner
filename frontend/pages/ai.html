@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studix AI Chat</title>
+
+    <link rel="stylesheet" href="../css/ai.css">
+    <link rel="icon" href="../img/academic.png">
+</head>
+
+<body class="ai-page">
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Studix</div>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="planner.html">Planner</a>
+    </nav>
+</header>
+
+<!-- CHAT CONTAINER -->
+<div class="chat-container">
+
+    <div class="chat-header">
+        <h2>AI Study Assistant</h2>
+        <p>Ask anything about your studies</p>
+    </div>
+
+    <!-- CHAT MESSAGES -->
+    <div class="chat-box" id="chatBox">
+        <div class="message ai">
+            Hello! 👋 Ask me to generate a study plan or explain a topic.
+        </div>
+    </div>
+
+    <!-- INPUT -->
+    <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+<script src="../js/ai.js"></script>
+
+</body>
+</html>
